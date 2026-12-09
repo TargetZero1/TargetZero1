@@ -20,7 +20,7 @@
 
 > **"Code is the clay, and the engine is my kiln."**
 
-I am a **Game Developer** and **Software Engineer** specializing in Roblox Development and Back End Engineering. Currently pursuing my Bachelor's Degree at Universitas Negeri Malang.
+I am a **Game Developer** and **Software Engineer** specializing in Roblox Development and SaaS Development. Currently pursuing my Bachelor's Degree at Universitas Negeri Malang.
 
 * **🛠️ Engine:** Unity (C#) & Roblox (Luau)
 * **🌐 Web:** Laravel & PHP Backend Architecture
