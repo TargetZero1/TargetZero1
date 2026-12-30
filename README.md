@@ -1,71 +1,59 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img src="./assets/header-dark.svg" width="100%" alt="Vijaypal Singh Brara (@TargetZero1)" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg" />
+    <img src="./assets/dark_mode.svg" width="100%" alt="TargetZero1 GitHub profile stats" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed"><b>Latest Repositories</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/vijaybrara/"><b>LinkedIn</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://discord.com/users/328461326463991808"><b>Discord</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://vijaybrara.com/"><b>Portfolio</b></a>
-  &nbsp;&middot;&nbsp;
-  <img src="https://img.shields.io/github/stars/TargetZero1?affiliations=OWNER&amp;style=flat-square&amp;label=stars&amp;labelColor=161b22&amp;color=30363d" align="absmiddle" alt="Total stars" />
+  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed"><img src="https://img.shields.io/badge/Latest_Repos-e5484d?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Latest Repos" /></a>
+  <a href="https://www.linkedin.com/in/vijaybrara/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://discord.com/users/328461326463991808"><img src="https://img.shields.io/badge/Discord-5865f2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/TargetZero1?affiliations=OWNER&amp;style=flat-square&amp;label=total%20stars&amp;color=eab308" alt="Total Stars" />
+  <img src="https://img.shields.io/github/downloads/TargetZero1/paperbat/total?style=flat-square&amp;label=paperbat%20downloads&amp;color=16a34a" alt="Paperbat Downloads" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-    <img src="./assets/telemetry-dark.svg" width="100%" alt="Codebase composition and engineering focus" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skyline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skyline-light.svg" />
+    <img src="./assets/skyline-dark.svg" width="100%" alt="3D isometric contribution skyline" />
   </picture>
 </p>
 
-### Selected Work
-
 <p align="center">
-  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-paperbat-light.svg" /><img src="./assets/card-paperbat-dark.svg" width="49%" alt="Paperbat" /></picture></a>
-  <a href="https://github.com/TargetZero1/rustbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rustbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rustbat-light.svg" /><img src="./assets/card-rustbat-dark.svg" width="49%" alt="Rustbat" /></picture></a>
-  <a href="https://github.com/TargetZero1/rust-z"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-z-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-z-light.svg" /><img src="./assets/card-rust-z-dark.svg" width="49%" alt="Rust-Z" /></picture></a>
-  <a href="https://github.com/TargetZero1/fery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fery-light.svg" /><img src="./assets/card-fery-dark.svg" width="49%" alt="Fery" /></picture></a>
-  <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="49%" alt="Fusion Merge Simulator" /></picture></a>
-  <a href="https://github.com/TargetZero1/Bread-Factory-Tycoon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bread-factory-tycoon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bread-factory-tycoon-light.svg" /><img src="./assets/card-bread-factory-tycoon-dark.svg" width="49%" alt="Bread Factory Tycoon" /></picture></a>
-  <a href="https://github.com/TargetZero1/Fishing_Chef"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fishing-chef-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fishing-chef-light.svg" /><img src="./assets/card-fishing-chef-dark.svg" width="49%" alt="Fishing Chef" /></picture></a>
-  <a href="https://github.com/TargetZero1/BUMDes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bumdes-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bumdes-light.svg" /><img src="./assets/card-bumdes-dark.svg" width="49%" alt="BUMDes" /></picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img src="./assets/snake-dark.svg" width="100%" alt="Animated contribution snake" />
+  </picture>
 </p>
 
 <details>
-<summary><b>More repositories &amp; weekly builds</b></summary>
+<summary><b>Projects &amp; Weekly Builds (Games, Rust Apps &amp; Web)</b></summary>
 <br />
 
-| Repository | Domain | Primary Stack |
+| Project | Category | Stack |
 | :--- | :--- | :--- |
+| [paperbat](https://github.com/TargetZero1/paperbat) | Offline PDF editor, 46-cmd CLI &amp; 44-tool MCP server | Rust, Tauri, Leptos WASM |
+| [rustbat](https://github.com/TargetZero1/rustbat) | Local-first MITM HTTP/2, gRPC &amp; AI traffic studio | Rust, Tauri, MCP |
+| [rust-z](https://github.com/TargetZero1/rust-z) | Zero-driver Windows hardware &amp; 3D PBR inspector | Rust, Leptos WASM, MCP |
+| [fery](https://github.com/TargetZero1/fery) | Zero-adware SFTP, S3 &amp; R2 cloud transfer studio | Rust |
 | [bloodup](https://github.com/TargetZero1/bloodup) | Toolchain manager &amp; CLI installer for Blood | Rust, PowerShell |
-| [FFS_Roblox](https://github.com/TargetZero1/FFS_Roblox) | Roblox gameplay systems &amp; mechanics | Lua, Python |
-| [OGS-Roblox](https://github.com/TargetZero1/OGS-Roblox) | Roblox simulator systems &amp; architecture | Lua |
+| [Fusion-Merge-Simulator](https://github.com/TargetZero1/Fusion-Merge-Simulator) | Roblox merge simulator game | Lua, Roblox Studio |
+| [Bread-Factory-Tycoon](https://github.com/TargetZero1/Bread-Factory-Tycoon) | Roblox tycoon game | Luau, Rojo |
+| [Fishing_Chef](https://github.com/TargetZero1/Fishing_Chef) | Roblox game + web companion | Blade, PHP, Luau |
+| [FFS_Roblox](https://github.com/TargetZero1/FFS_Roblox) | Roblox gameplay systems | Lua, Python |
+| [OGS-Roblox](https://github.com/TargetZero1/OGS-Roblox) | Roblox simulator systems | Lua |
 | [Pokedex-MMORPG](https://github.com/TargetZero1/Pokedex-MMORPG) | MMORPG game prototype | Game Dev |
-| [HMDTEI-Website](https://github.com/TargetZero1/HMDTEI-Website) | Organization web platform | TypeScript, Docker |
-| [Website-Positron](https://github.com/TargetZero1/Website-Positron) | Event &amp; community web platform | Web |
-| [JayPOS](https://github.com/TargetZero1/JayPOS) | Point-of-sale web system | PHP, Laravel Blade |
+| [BUMDes](https://github.com/TargetZero1/BUMDes) | Village enterprise web platform | JS, PLpgSQL |
+| [HMDTEI-Website](https://github.com/TargetZero1/HMDTEI-Website) | Organization website | TypeScript, Docker |
+| [JayPOS](https://github.com/TargetZero1/JayPOS) | Point-of-sale web app | PHP, Laravel Blade |
 | [Accounting-System](https://github.com/TargetZero1/Accounting-System) | Web accounting platform | PHP, Vue |
-| [SalesCraft-Pro](https://github.com/TargetZero1/SalesCraft-Pro) | Sales management application | Java, HTML/CSS |
+| [SalesCraft-Pro](https://github.com/TargetZero1/SalesCraft-Pro) | Sales management system | Java, JS |
 | [Lemonade_Android](https://github.com/TargetZero1/Lemonade_Android) | Android mobile app | Kotlin |
 
-New games, Rust tools, and web builds ship frequently. View the live list sorted by most recent push: [All repositories &rarr;](https://github.com/TargetZero1?tab=repositories&sort=pushed)
+New games, Rust tools, and web builds ship regularly. [Browse all repositories sorted by latest push &rarr;](https://github.com/TargetZero1?tab=repositories&sort=pushed)
 
 </details>
-
-### Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TargetZero1&amp;bg_color=0d1117&amp;color=7d8590&amp;line=e6edf3&amp;point=e5484d&amp;area=true&amp;area_color=1c222b&amp;hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TargetZero1&amp;bg_color=ffffff&amp;color=656d76&amp;line=1f2328&amp;point=cf222e&amp;area=true&amp;area_color=eaeef2&amp;hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=TargetZero1&amp;bg_color=0d1117&amp;color=7d8590&amp;line=e6edf3&amp;point=e5484d&amp;area=true&amp;area_color=1c222b&amp;hide_border=true" width="100%" alt="Commit activity graph" />
-  </picture>
-</p>
