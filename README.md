@@ -30,25 +30,31 @@
   </picture>
 </p>
 
+### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-paperbat-light.svg" /><img src="./assets/card-paperbat-dark.svg" width="49%" alt="Paperbat" /></picture></a>
+  <a href="https://github.com/TargetZero1/rustbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rustbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rustbat-light.svg" /><img src="./assets/card-rustbat-dark.svg" width="49%" alt="Rustbat" /></picture></a>
+  <a href="https://github.com/TargetZero1/rust-z"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-z-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-z-light.svg" /><img src="./assets/card-rust-z-dark.svg" width="49%" alt="Rust-Z" /></picture></a>
+  <a href="https://github.com/TargetZero1/fery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fery-light.svg" /><img src="./assets/card-fery-dark.svg" width="49%" alt="Fery" /></picture></a>
+  <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="49%" alt="Fusion Merge Simulator" /></picture></a>
+  <a href="https://github.com/TargetZero1/Bread-Factory-Tycoon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bread-factory-tycoon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bread-factory-tycoon-light.svg" /><img src="./assets/card-bread-factory-tycoon-dark.svg" width="49%" alt="Bread Factory Tycoon" /></picture></a>
+  <a href="https://github.com/TargetZero1/Fishing_Chef"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fishing-chef-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fishing-chef-light.svg" /><img src="./assets/card-fishing-chef-dark.svg" width="49%" alt="Fishing Chef" /></picture></a>
+  <a href="https://github.com/TargetZero1/BUMDes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bumdes-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bumdes-light.svg" /><img src="./assets/card-bumdes-dark.svg" width="49%" alt="BUMDes" /></picture></a>
+</p>
+
 <details>
-<summary><b>Projects &amp; Weekly Builds (Games, Rust Apps &amp; Web)</b></summary>
+<summary><b>More repositories &amp; weekly builds</b></summary>
 <br />
 
 | Project | Category | Stack |
 | :--- | :--- | :--- |
-| [paperbat](https://github.com/TargetZero1/paperbat) | Offline PDF editor, 46-cmd CLI &amp; 44-tool MCP server | Rust, Tauri, Leptos WASM |
-| [rustbat](https://github.com/TargetZero1/rustbat) | Local-first MITM HTTP/2, gRPC &amp; AI traffic studio | Rust, Tauri, MCP |
-| [rust-z](https://github.com/TargetZero1/rust-z) | Zero-driver Windows hardware &amp; 3D PBR inspector | Rust, Leptos WASM, MCP |
-| [fery](https://github.com/TargetZero1/fery) | Zero-adware SFTP, S3 &amp; R2 cloud transfer studio | Rust |
 | [bloodup](https://github.com/TargetZero1/bloodup) | Toolchain manager &amp; CLI installer for Blood | Rust, PowerShell |
-| [Fusion-Merge-Simulator](https://github.com/TargetZero1/Fusion-Merge-Simulator) | Roblox merge simulator game | Lua, Roblox Studio |
-| [Bread-Factory-Tycoon](https://github.com/TargetZero1/Bread-Factory-Tycoon) | Roblox tycoon game | Luau, Rojo |
-| [Fishing_Chef](https://github.com/TargetZero1/Fishing_Chef) | Roblox game + web companion | Blade, PHP, Luau |
 | [FFS_Roblox](https://github.com/TargetZero1/FFS_Roblox) | Roblox gameplay systems | Lua, Python |
 | [OGS-Roblox](https://github.com/TargetZero1/OGS-Roblox) | Roblox simulator systems | Lua |
 | [Pokedex-MMORPG](https://github.com/TargetZero1/Pokedex-MMORPG) | MMORPG game prototype | Game Dev |
-| [BUMDes](https://github.com/TargetZero1/BUMDes) | Village enterprise web platform | JS, PLpgSQL |
 | [HMDTEI-Website](https://github.com/TargetZero1/HMDTEI-Website) | Organization website | TypeScript, Docker |
+| [Website-Positron](https://github.com/TargetZero1/Website-Positron) | Event &amp; community web platform | Web |
 | [JayPOS](https://github.com/TargetZero1/JayPOS) | Point-of-sale web app | PHP, Laravel Blade |
 | [Accounting-System](https://github.com/TargetZero1/Accounting-System) | Web accounting platform | PHP, Vue |
 | [SalesCraft-Pro](https://github.com/TargetZero1/SalesCraft-Pro) | Sales management system | Java, JS |

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 146" width="484" height="146" role="img" aria-label="BUMDes">
+  <defs>
+    <clipPath id="cp-bumdes-light">
+      <rect x="0.75" y="0.75" width="482.5" height="144.5" rx="14"/>
+    </clipPath>
+    <clipPath id="bp-bumdes-light">
+      <rect x="20" y="102" width="444" height="3.5" rx="1.75"/>
+    </clipPath>
+    <radialGradient id="gl-bumdes-light" cx="0.06" cy="0.14" r="0.46">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp-bumdes-light)">
+    <rect width="484" height="146" fill="#f6f8fa"/>
+    <rect width="484" height="146" fill="url(#gl-bumdes-light)"/>
+    <rect x="0" y="0" width="484" height="2.5" fill="#3fb950"/>
+    <rect x="20" y="19" width="26" height="26" rx="7" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.35" stroke-width="0.9"/>
+    <path d="M26.8 30.5 33 27l6.2 3.5L33 34l-6.2-3.5Zm0 3.7L33 37.7l6.2-3.5" fill="none" stroke="#3fb950" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="55" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="-0.2" fill="#1f2328">BUMDes</text>
+    <rect x="354" y="22" width="110" height="20" rx="5" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+    <text x="409.0" y="35.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="600" letter-spacing="0.4" fill="#4b5563">FULL-STACK · WEB</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4b5563">Village enterprise web platform built with JavaScript,</text><text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4b5563">HTML/CSS, and PostgreSQL (PLpgSQL).</text>
+    <rect x="20" y="102" width="444" height="3.5" rx="1.75" fill="#e1e6eb"/>
+    <g clip-path="url(#bp-bumdes-light)"><rect x="20.0" y="102" width="283.2" height="3.5" fill="#d9b72b"/><rect x="303.2" y="102" width="125.4" height="3.5" fill="#336790"/><rect x="428.6" y="102" width="29.4" height="3.5" fill="#3178c6"/><rect x="458.0" y="102" width="5.2" height="3.5" fill="#6e56cf"/><rect x="463.2" y="102" width="2.0" height="3.5" fill="#e34c26"/></g>
+    <circle cx="25" cy="123" r="4.2" fill="#d9b72b"/>
+    <text x="34" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#57606a">JavaScript</text>
+    
+    <text x="464" y="127" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Updated Oct 2026</text>
+  </g>
+  <rect x="0.75" y="0.75" width="482.5" height="144.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+</svg>

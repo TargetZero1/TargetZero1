@@ -14,6 +14,7 @@ import json
 import math
 import os
 import subprocess
+import textwrap
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -29,6 +30,85 @@ LEVEL_MAP = {
     "SECOND_QUARTILE": 2,
     "THIRD_QUARTILE": 3,
     "FOURTH_QUARTILE": 4,
+}
+
+SHOWCASE = [
+    (
+        "paperbat",
+        "RUST · PDF / CLI / MCP",
+        "#e5484d",
+        "doc",
+        "Offline PDF editor in pure Rust. 7.23 MB Tauri + Leptos WASM app, 46-command CLI, 44-tool MCP server, and offline OCR.",
+    ),
+    (
+        "rustbat",
+        "RUST · MITM / AI / MCP",
+        "#f97316",
+        "net",
+        "Local-first, zero-UAC MITM HTTP/2, gRPC, WebSocket, GraphQL, and AI traffic studio (3.58 MB, CLI & 14-tool MCP).",
+    ),
+    (
+        "rust-z",
+        "RUST · HARDWARE / 3D",
+        "#dea584",
+        "cpu",
+        "Zero-kernel-driver Windows hardware studio with 3D PBR inspector, sensors matrix, stress lab, CLI, and 14-tool MCP.",
+    ),
+    (
+        "fery",
+        "RUST · SFTP / S3 / R2",
+        "#a855f7",
+        "cloud",
+        "Pure-Rust, zero-adware SFTP, S3, and Cloudflare R2 file transfer engine and native desktop studio.",
+    ),
+    (
+        "Fusion-Merge-Simulator",
+        "ROBLOX · LUA GAME",
+        "#38bdf8",
+        "pad",
+        "Personal Roblox simulator game built in Lua with merge progression loops, upgrade economies, and custom systems.",
+    ),
+    (
+        "Bread-Factory-Tycoon",
+        "ROBLOX · LUAU TYCOON",
+        "#0ea5e9",
+        "pad",
+        "Roblox tycoon built in Luau featuring production lines, economy curves, and modular Rojo architecture.",
+    ),
+    (
+        "Fishing_Chef",
+        "ROBLOX · GAME + WEB",
+        "#38bdf8",
+        "pad",
+        "Roblox fishing and cooking game ecosystem paired with web companion and community tracking tools.",
+    ),
+    (
+        "BUMDes",
+        "FULL-STACK · WEB",
+        "#3fb950",
+        "web",
+        "Village enterprise web platform built with JavaScript, HTML/CSS, and PostgreSQL (PLpgSQL).",
+    ),
+]
+
+LANG_COLORS = {
+    "Rust": "#dea584",
+    "Lua": "#38bdf8",
+    "Luau": "#0ea5e9",
+    "JavaScript": "#d9b72b",
+    "TypeScript": "#3178c6",
+    "Blade": "#f7523f",
+    "PHP": "#777bb4",
+    "CSS": "#6e56cf",
+    "HTML": "#e34c26",
+    "Shell": "#89e051",
+    "PowerShell": "#012456",
+    "Python": "#3572a5",
+    "PLpgSQL": "#336790",
+    "NSIS": "#8d6e63",
+    "Ruby": "#cc342d",
+    "Kotlin": "#a97bff",
+    "Java": "#b07219",
 }
 
 
@@ -51,8 +131,9 @@ def fetch_data() -> dict:
           nodes {
             name
             stargazerCount
+            forkCount
             pushedAt
-            primaryLanguage { name }
+            primaryLanguage { name color }
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
@@ -462,9 +543,149 @@ def render_snake(data: dict, mode: str) -> str:
 """
 
 
+def card_icon_svg(kind: str, color: str) -> str:
+    if kind == "doc":
+        return (
+            f'<path d="M29 24.5h6.5l3 3v10a1.5 1.5 0 0 1-1.5 1.5h-8a1.5 1.5 0 0 1-1.5-1.5v-11.5a1.5 1.5 0 0 1 1.5-1.5Z" '
+            f'fill="none" stroke="{color}" stroke-width="1.5" stroke-linejoin="round"/>'
+            f'<line x1="30.5" y1="31.5" x2="35.5" y2="31.5" stroke="{color}" stroke-width="1.3" stroke-linecap="round"/>'
+            f'<line x1="30.5" y1="34.8" x2="34.5" y2="34.8" stroke="{color}" stroke-width="1.3" stroke-linecap="round"/>'
+        )
+    if kind == "net":
+        return (
+            f'<polyline points="26.5,32 29.5,32 31.5,27 34.5,37 36.5,32 39.5,32" '
+            f'fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
+        )
+    if kind == "cpu":
+        return (
+            f'<rect x="29" y="28" width="8" height="8" rx="1.4" fill="none" stroke="{color}" stroke-width="1.5"/>'
+            f'<path d="M31.5 25v3M34.5 25v3M31.5 36v3M34.5 36v3M26 30.5h3M26 33.5h3M37 30.5h3M37 33.5h3" '
+            f'stroke="{color}" stroke-width="1.3" stroke-linecap="round"/>'
+        )
+    if kind == "cloud":
+        return (
+            f'<path d="M28.5 36a3 3 0 0 1-.2-6 4 4 0 0 1 7.6-1.2 2.8 2.8 0 0 1 1.6 5.1c-.4.2-.9.1-1.3.1H28.5Z" '
+            f'fill="none" stroke="{color}" stroke-width="1.5" stroke-linejoin="round"/>'
+        )
+    if kind == "pad":
+        return (
+            f'<path d="M26.8 34.5l2.2-5.2h8l2.2 5.2-2.2 2.3-1.7-2.2h-4.6l-1.7 2.2-2.2-2.3Z" '
+            f'fill="none" stroke="{color}" stroke-width="1.4" stroke-linejoin="round"/>'
+            f'<circle cx="30.8" cy="32" r="0.9" fill="{color}"/>'
+            f'<circle cx="35.3" cy="31.5" r="0.9" fill="{color}"/>'
+        )
+    return (
+        f'<path d="M26.8 30.5 33 27l6.2 3.5L33 34l-6.2-3.5Zm0 3.7L33 37.7l6.2-3.5" '
+        f'fill="none" stroke="{color}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>'
+    )
+
+
+def render_project_card(repo_data: dict, tag: str, accent: str, icon_kind: str, desc: str, mode: str) -> str:
+    slug_id = esc(repo_data["name"].lower().replace("_", "-"))
+    name = esc(repo_data["name"])
+    stars = repo_data["stargazerCount"]
+    forks = repo_data.get("forkCount", 0)
+    pl = repo_data.get("primaryLanguage") or {}
+    lang = pl.get("name") or "Code"
+    lang_color = LANG_COLORS.get(lang, pl.get("color") or "#8b949e")
+    updated = datetime.fromisoformat(repo_data["pushedAt"].replace("Z", "+00:00")).strftime("%b %Y")
+
+    if mode == "dark":
+        bg, border, divider = "#161b22", "#30363d", "#21262d"
+        fg, fg_dim, muted = "#e6edf3", "#9ca6b3", "#8b949e"
+        tag_bg, tag_border, tag_fg = "#1d2430", "#30363d", "#c9d1d9"
+        glow_op, bar_bg = "0.11", "#21262d"
+    else:
+        bg, border, divider = "#f6f8fa", "#d0d7de", "#d8dee4"
+        fg, fg_dim, muted = "#1f2328", "#4b5563", "#57606a"
+        tag_bg, tag_border, tag_fg = "#eef1f4", "#d0d7de", "#4b5563"
+        glow_op, bar_bg = "0.07", "#e1e6eb"
+
+    tag_w = max(84, int(len(tag) * 5.8) + 18)
+    tag_x = 484 - 20 - tag_w
+
+    wrapped = textwrap.wrap(desc, width=62)
+    if len(wrapped) > 2:
+        line2 = wrapped[1][:59].rstrip(" ,.;:") + "..."
+        wrapped = [wrapped[0], line2]
+    sans = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    mono = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    desc_svg = "".join(
+        f'<text x="20" y="{68 + i * 18}" font-family="{sans}" font-size="12" fill="{fg_dim}">{esc(ln)}</text>'
+        for i, ln in enumerate(wrapped)
+    )
+
+    # Real per-repo language composition bar (444px x 3.5px)
+    edges = (repo_data.get("languages") or {}).get("edges") or []
+    total_bytes = sum(e["size"] for e in edges) or 1
+    bar_x, bar_y, bar_w, bar_h = 20, 102, 444, 3.5
+    segs = []
+    cx = float(bar_x)
+    for e in edges:
+        sw = max(2.0, bar_w * (e["size"] / total_bytes))
+        sc = LANG_COLORS.get(e["node"]["name"], "#6e7681")
+        segs.append(f'<rect x="{cx:.1f}" y="{bar_y}" width="{sw:.1f}" height="{bar_h}" fill="{sc}"/>')
+        cx += sw
+
+    # Metadata baseline (lang, stars, forks, updated)
+    meta_x = 20 + 13 + len(lang) * 6.8 + 16
+    extra_meta = []
+    if stars > 0:
+        extra_meta.append(
+            f'<path transform="translate({meta_x:.1f}, 117) scale(0.75)" '
+            f'd="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" '
+            f'fill="{muted}"/>'
+            f'<text x="{meta_x + 15.5:.1f}" y="127" font-family="{mono}" font-size="11" fill="{muted}">{stars:,}</text>'
+        )
+        meta_x += 15.5 + len(f"{stars:,}") * 6.8 + 16
+    if forks > 0:
+        extra_meta.append(
+            f'<path transform="translate({meta_x:.1f}, 117) scale(0.75)" '
+            f'd="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" '
+            f'fill="{muted}"/>'
+            f'<text x="{meta_x + 15:.1f}" y="127" font-family="{mono}" font-size="11" fill="{muted}">{forks:,}</text>'
+        )
+
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 146" width="484" height="146" role="img" aria-label="{name}">
+  <defs>
+    <clipPath id="cp-{slug_id}-{mode}">
+      <rect x="0.75" y="0.75" width="482.5" height="144.5" rx="14"/>
+    </clipPath>
+    <clipPath id="bp-{slug_id}-{mode}">
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="1.75"/>
+    </clipPath>
+    <radialGradient id="gl-{slug_id}-{mode}" cx="0.06" cy="0.14" r="0.46">
+      <stop offset="0%" stop-color="{accent}" stop-opacity="{glow_op}"/>
+      <stop offset="100%" stop-color="{bg}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp-{slug_id}-{mode})">
+    <rect width="484" height="146" fill="{bg}"/>
+    <rect width="484" height="146" fill="url(#gl-{slug_id}-{mode})"/>
+    <rect x="0" y="0" width="484" height="2.5" fill="{accent}"/>
+    <rect x="20" y="19" width="26" height="26" rx="7" fill="{accent}" fill-opacity="0.14" stroke="{accent}" stroke-opacity="0.35" stroke-width="0.9"/>
+    {card_icon_svg(icon_kind, accent)}
+    <text x="55" y="37" font-family="{sans}" font-size="15.5" font-weight="700" letter-spacing="-0.2" fill="{fg}">{name}</text>
+    <rect x="{tag_x}" y="22" width="{tag_w}" height="20" rx="5" fill="{tag_bg}" stroke="{tag_border}" stroke-width="1"/>
+    <text x="{tag_x + tag_w / 2:.1f}" y="35.5" text-anchor="middle" font-family="{mono}" font-size="8.4" font-weight="600" letter-spacing="0.4" fill="{tag_fg}">{esc(tag)}</text>
+    {desc_svg}
+    <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="1.75" fill="{bar_bg}"/>
+    <g clip-path="url(#bp-{slug_id}-{mode})">{''.join(segs)}</g>
+    <circle cx="25" cy="123" r="4.2" fill="{lang_color}"/>
+    <text x="34" y="127" font-family="{mono}" font-size="11" fill="{muted}">{esc(lang)}</text>
+    {''.join(extra_meta)}
+    <text x="464" y="127" text-anchor="end" font-family="{mono}" font-size="10.5" fill="{muted}">Updated {esc(updated)}</text>
+  </g>
+  <rect x="0.75" y="0.75" width="482.5" height="144.5" rx="14" fill="none" stroke="{border}" stroke-width="1.1"/>
+</svg>
+"""
+
+
 def main() -> None:
     data = fetch_data()
     wolf_lines = load_wolf_ascii(data["avatarUrl"])
+    by_name = {r["name"]: r for r in data["repositories"]["nodes"]}
 
     write_svg("dark_mode.svg", render_profile_card(data, wolf_lines, "dark"))
     write_svg("light_mode.svg", render_profile_card(data, wolf_lines, "light"))
@@ -472,6 +693,14 @@ def main() -> None:
     write_svg("skyline-light.svg", render_skyline(data, "light"))
     write_svg("snake-dark.svg", render_snake(data, "dark"))
     write_svg("snake-light.svg", render_snake(data, "light"))
+
+    for mode in ("dark", "light"):
+        for repo_name, tag, accent, icon_kind, desc in SHOWCASE:
+            slug = repo_name.lower().replace("_", "-")
+            write_svg(
+                f"card-{slug}-{mode}.svg",
+                render_project_card(by_name[repo_name], tag, accent, icon_kind, desc, mode),
+            )
 
 
 if __name__ == "__main__":
