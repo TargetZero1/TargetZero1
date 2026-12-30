@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" width="960" height="148" role="img" aria-label="Vijaypal Singh Brara profile header">
+  <defs>
+    <clipPath id="hdr-clip">
+      <rect x="0.75" y="0.75" width="958.5" height="146.5" rx="12"/>
+    </clipPath>
+    <pattern id="hdr-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1c222b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#hdr-clip)">
+    <rect width="960" height="148" fill="#12171e"/>
+    <rect width="960" height="148" fill="url(#hdr-grid)" opacity="0.55"/>
+    <rect width="960" height="148" fill="#12171e" opacity="0.42"/>
+    <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#e6edf3">Vijaypal Singh Brara</text>
+    <text x="28" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8590">@TargetZero1  ·  Indonesia  ·  Universitas Negeri Malang  ·  since 2020</text>
+    <text x="28" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9ca6b3">Roblox (Luau)  /  Unity (C#)  /  Rust Desktop &amp; MCP  /  Laravel &amp; React</text>
+    <rect x="602" y="38" width="104" height="72" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/><text x="654" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#e6edf3">1,469</text><text x="654" y="93" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#7d8590">STARS</text><rect x="716" y="38" width="104" height="72" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/><text x="768" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#e6edf3">3,843</text><text x="768" y="93" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#7d8590">1Y COMMITS</text><rect x="830" y="38" width="104" height="72" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/><text x="882" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#e6edf3">30</text><text x="882" y="93" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#7d8590">ORIGINAL REPOS</text>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="146.5" rx="12" fill="none" stroke="#262c36" stroke-width="1"/>
+</svg>
