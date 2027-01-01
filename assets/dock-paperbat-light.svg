@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-label="Paperbat">
+  <defs>
+    <radialGradient id="dk-paperbat-light" cx="0.1" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="#f8fafc"/>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="url(#dk-paperbat-light)"/>
+  <rect x="9" y="9" width="30" height="30" rx="8" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.35" stroke-width="0.9"/>
+  <g transform="translate(16.2,16.2) scale(0.98)" fill="none" stroke="#f97316" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h5.5L13 5.5V14H4z"/><path d="M9.5 2v3.5H13M6.2 8.5h4.6M6.2 11h3.2"/></g>
+  <text x="48" y="23" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#09090b">Paperbat</text>
+  <text x="48" y="36" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" fill="#71717a">1.67k stars / 24.2k dl</text>
+  <g transform="translate(216.0,18.0)" fill="none" stroke="#71717a" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M4.5 2H10v5.5"/></g>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="none" stroke="#e2e4ea" stroke-width="1"/>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-label="Discord">
+  <defs>
+    <radialGradient id="dk-discord-dark" cx="0.1" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0a0a0e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="#111117"/>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="url(#dk-discord-dark)"/>
+  <rect x="9" y="9" width="30" height="30" rx="8" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-opacity="0.35" stroke-width="0.9"/>
+  <g transform="translate(16.2,16.2) scale(0.98)" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-linejoin="round"><path d="M2.5 3.8A1.8 1.8 0 0 1 4.3 2h7.4a1.8 1.8 0 0 1 1.8 1.8v6.1a1.8 1.8 0 0 1-1.8 1.8H7l-3.2 2.4v-2.4H4.3a1.8 1.8 0 0 1-1.8-1.8z"/></g>
+  <text x="48" y="23" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#f4f4f6">Discord</text>
+  <text x="48" y="36" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" fill="#6b7280">TargetZero1</text>
+  <g transform="translate(216.0,18.0)" fill="none" stroke="#6b7280" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M4.5 2H10v5.5"/></g>
+  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="13" fill="none" stroke="#2a2a36" stroke-width="1"/>
+</svg>

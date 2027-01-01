@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 188" width="492" height="188" role="img" aria-label="pyblood">
+  <defs>
+    <clipPath id="bc-pyblood-dark"><rect x="0.75" y="0.75" width="490.5" height="186.5" rx="16"/></clipPath>
+    <radialGradient id="bg-pyblood-dark" cx="0.08" cy="0.15" r="0.58">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a0a0e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#bc-pyblood-dark)">
+    <rect width="492" height="188" fill="#0a0a0e"/>
+    <rect width="492" height="188" fill="url(#bg-pyblood-dark)"/>
+    <rect x="0" y="0" width="492" height="2.4" fill="#3b82f6"/>
+    <rect x="22" y="19" width="32" height="32" rx="9" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="0.9"/>
+    <g transform="translate(29.8,26.8) scale(1.02)" fill="none" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="5.5 4.2 1.8 8 5.5 11.8"/><polyline points="10.5 4.2 14.2 8 10.5 11.8"/><line x1="9.2" y1="3" x2="6.8" y2="13"/></g>
+    <text x="64" y="41" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.3" fill="#f4f4f6">pyblood</text>
+    <rect x="381.8" y="24" width="88.2" height="21" rx="6" fill="#181822" stroke="#2e2e3d" stroke-width="0.9"/>
+    <text x="425.9" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.4" font-weight="700" letter-spacing="0.4" fill="#3b82f6">ABI3 WHEELS</text>
+    <text x="22" y="78" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.4" fill="#9ca3af">Pure-Python PEP 517/660 backend compiling Blood functions and</text><text x="22" y="95" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.4" fill="#9ca3af">std.hot classes into abi3 wheels.</text>
+    <rect x="22" y="114" width="448" height="36" rx="9" fill="#16161f" stroke="#1f1f29" stroke-width="0.9"/><text x="36" y="135.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.8" fill="#6b7280">scale</text><rect x="74" y="128" width="96" height="6" rx="3" fill="#3b82f6"/><text x="176" y="135.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.8" font-weight="700" fill="#3b82f6">511x</text><text x="218" y="135.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.8" fill="#6b7280">dot</text><rect x="246" y="128" width="54" height="6" rx="3" fill="#38bdf8"/><text x="306" y="135.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.8" font-weight="700" fill="#38bdf8">76.8x</text><rect x="360" y="124" width="98" height="16" rx="4" fill="#10b981" fill-opacity="0.16"/><text x="409" y="135" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.8" font-weight="600" fill="#10b981">v1.0.0 &#183; abi3</text>
+    <circle cx="27" cy="168" r="4" fill="#3b82f6"/>
+    <text x="36" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.2" fill="#9ca3af">Python</text>
+    <path transform="translate(96.0,162.5) scale(0.68)" fill="#9ca3af" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+    <text x="110" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.2" fill="#9ca3af">2</text>
+    <text x="470" y="172" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.6" fill="#6b7280">Updated Jan 2027</text>
+  </g>
+  <rect x="0.75" y="0.75" width="490.5" height="186.5" rx="16" fill="none" stroke="#2a2a36" stroke-width="1.1"/>
+</svg>
