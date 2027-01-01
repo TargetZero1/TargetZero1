@@ -1,29 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 322 158" width="322" height="158" role="img" aria-label="Fusion Merge Simulator">
-  <defs>
-    <clipPath id="gc-fusion-merge-simulator-dark"><rect x="0.75" y="0.75" width="320.5" height="156.5" rx="16"/></clipPath>
-    <radialGradient id="gg-fusion-merge-simulator-dark" cx="0.1" cy="0.12" r="0.65">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0a0a0e" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <g clip-path="url(#gc-fusion-merge-simulator-dark)">
-    <rect width="322" height="158" fill="#0a0a0e"/>
-    <rect width="322" height="158" fill="url(#gg-fusion-merge-simulator-dark)"/>
-    <rect x="0" y="0" width="322" height="2.4" fill="#38bdf8"/>
-    <rect x="18" y="19" width="30" height="30" rx="8" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="0.9"/>
-    <g transform="translate(25.3,26.3) scale(0.96)" fill="none" stroke="#38bdf8" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="1.8" y="4.8" width="12.4" height="7" rx="3.2"/><path d="M4.8 8.3h2.4M6 7.1v2.4"/><circle cx="10.6" cy="7.7" r="0.65" fill="#38bdf8" stroke="none"/><circle cx="12" cy="9" r="0.65" fill="#38bdf8" stroke="none"/></g>
-    <text x="55" y="38.5" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.0" font-weight="700" letter-spacing="-0.2" fill="#f4f4f6">Fusion Merge Simulator</text>
-    <rect x="250.0" y="23" width="54.0" height="20" rx="5" fill="#181822" stroke="#2e2e3d" stroke-width="0.9"/>
-    <text x="277.0" y="36" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="8.0" font-weight="700" fill="#38bdf8">ROBLOX</text>
-    <text x="18" y="79.0" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.7" fill="#9ca3af">Roblox simulator in Lua with merge loops,</text><text x="18" y="95.5" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.7" fill="#9ca3af">upgrades, and custom economies.</text>
-    <rect x="18" y="116" width="286" height="4" rx="2" fill="#23232e"/>
-    <rect x="18" y="116" width="214" height="4" rx="2" fill="#38bdf8"/>
-    <circle cx="23" cy="138" r="3.8" fill="#38bdf8"/>
-    <text x="32" y="141.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.0" fill="#9ca3af">Lua</text>
-    <path transform="translate(82.0,132.5) scale(0.66)" fill="#9ca3af" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-    <text x="95" y="141.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.0" fill="#9ca3af">4</text>
-    <text x="304" y="141.5" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" fill="#6b7280">Jul 2023</text>
-  </g>
-  <rect x="0.75" y="0.75" width="320.5" height="156.5" rx="16" fill="none" stroke="#2a2a36" stroke-width="1.1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 152" width="492" height="152" role="img" aria-label="Fusion Merge Simulator">
+  <defs><clipPath id="clip-pc-fusion-merge-simulator-dark"><rect x="0.75" y="0.75" width="490.5" height="150.5" rx="18"/></clipPath><linearGradient id="base-pc-fusion-merge-simulator-dark" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14161f"/><stop offset="100%" stop-color="#0d0f15"/></linearGradient><linearGradient id="sheen-pc-fusion-merge-simulator-dark" x1="0" y1="0" x2="0.85" y2="0.9"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="48%" stop-color="#ffffff" stop-opacity="0"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient><linearGradient id="rim-pc-fusion-merge-simulator-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient><radialGradient id="g1-pc-fusion-merge-simulator-dark" cx="0.1" cy="0.08" r="0.58"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient><radialGradient id="g2-pc-fusion-merge-simulator-dark" cx="0.92" cy="0.92" r="0.54"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
+  <g clip-path="url(#clip-pc-fusion-merge-simulator-dark)"><rect width="492" height="152" fill="url(#base-pc-fusion-merge-simulator-dark)"/><rect width="492" height="152" fill="url(#g1-pc-fusion-merge-simulator-dark)"/><rect width="492" height="152" fill="url(#g2-pc-fusion-merge-simulator-dark)"/><rect width="492" height="152" fill="url(#sheen-pc-fusion-merge-simulator-dark)"/><rect x="0" y="0.75" width="492" height="1.2" fill="url(#rim-pc-fusion-merge-simulator-dark)"/>
+  <rect x="26" y="22" width="32" height="32" rx="9" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="0.9"/>
+  <g transform="translate(34.0,30.0) scale(1.0)" fill="none" stroke="#38bdf8" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="1.8" y="4.8" width="12.4" height="7" rx="3.2"/><path d="M4.8 8.3h2.4M6 7.1v2.4"/><circle cx="10.6" cy="7.7" r="0.65" fill="#38bdf8" stroke="none"/><circle cx="12" cy="9" r="0.65" fill="#38bdf8" stroke="none"/></g>
+  <text x="70" y="37" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="700" letter-spacing="-0.25" fill="#f4f5f7">Fusion Merge Simulator</text>
+  <text x="70" y="52" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.6" fill="#6e7787">ROBLOX · LUA GAME</text>
+  <g transform="translate(454.0,28.0)" fill="none" stroke="#6e7787" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M4.5 2H10v5.5"/></g>
+  <text x="26" y="82" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.8" fill="#9aa3b2">Personal Roblox simulator game built in Lua with merge</text><text x="26" y="101" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.8" fill="#9aa3b2">progression loops and upgrade economies.</text>
+  <circle cx="31" cy="127" r="4" fill="#38bdf8"/><text x="41" y="131" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.6" fill="#9aa3b2">Lua</text><path transform="translate(77.4,121.5) scale(0.7)" fill="#9aa3b2" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/><text x="91.9" y="131" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.6" fill="#9aa3b2">4</text>
+  <text x="466" y="131" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.2" fill="#6e7787">Updated Jul 2023</text>
+  </g><rect x="0.75" y="0.75" width="490.5" height="150.5" rx="18" fill="none" stroke="#2a2f3d" stroke-width="1"/>
 </svg>

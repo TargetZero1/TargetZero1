@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate modern Linear/Apple-style Bento dark/light SVG assets for TargetZero1."""
+"""Generate calm frosted glass-pane dark/light SVG profile assets for TargetZero1."""
 
 from __future__ import annotations
 
@@ -7,89 +7,74 @@ import argparse
 import base64
 import io
 import json
-import os
 import subprocess
 import urllib.request
 from pathlib import Path
 
 from PIL import Image
-from svg_cards import (
-    render_activity,
-    render_blood_card,
-    render_flagship_paperbat,
-    render_game_card,
-    render_stack,
-    render_systems_card,
-)
-from svg_hero import render_analytics, render_dock_button, render_hero
-from svg_theme import THEMES, fmt_compact, validate_svg
+from svg_cards import render_flagship_paperbat, render_project_card, render_pulse
+from svg_hero import render_dock_button, render_hero
+from svg_theme import THEMES, validate_svg
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
-SYSTEMS_CARDS = [
+SELECTED_WORK = [
     (
         "rustbat",
-        "MITM / AI",
+        "MITM & AI TRAFFIC STUDIO · 3.58 MB",
         "#f97316",
         "pulse",
-        "Zero-UAC HTTP/2, gRPC, WS, and AI traffic studio (3.58 MB & 14-tool MCP).",
-    ),
-    (
-        "rust-z",
-        "HARDWARE",
-        "#dea584",
-        "cpu",
-        "Zero-driver Windows hardware studio with 3D PBR inspector and stress lab.",
+        "Zero-UAC HTTP/2, gRPC, WebSocket, and LLM traffic inspector with CLI and 14-tool redacted MCP.",
     ),
     (
         "fery",
-        "SFTP / S3",
+        "SFTP / S3 / R2 TRANSFER STUDIO",
         "#a855f7",
         "cloud",
-        "Pure-Rust, zero-adware SFTP, S3, and R2 file transfer engine & studio.",
+        "Pure-Rust, zero-adware SFTP, S3, and Cloudflare R2 file transfer engine and native desktop app.",
     ),
-]
-
-BLOOD_CARDS = [
+    (
+        "rust-z",
+        "HARDWARE STUDIO · 5.27 MB",
+        "#dea584",
+        "cpu",
+        "Zero-kernel-driver Windows hardware inspector with 3D PBR view, sensors matrix, and stress lab.",
+    ),
     (
         "bloodup",
-        "TOOLCHAIN",
+        "BLOOD TOOLCHAIN · 2.19 MB",
         "#e5484d",
         "drop",
         "Cross-platform Blood compiler manager, doctor, proof-mtime restorer, and node24 GitHub Action.",
     ),
     (
         "pyblood",
-        "ABI3 WHEELS",
+        "BLOOD TO PYTHON ABI3 · V1.0.0",
         "#3b82f6",
         "code",
-        "Pure-Python PEP 517/660 backend compiling Blood functions and std.hot classes into abi3 wheels.",
+        "Pure-Python PEP 517/660 backend compiling Blood functions and handle classes into abi3 wheels.",
     ),
-]
-
-GAME_CARDS = [
     (
         "Fusion-Merge-Simulator",
-        "ROBLOX",
+        "ROBLOX · LUA GAME",
         "#38bdf8",
-        "Roblox simulator in Lua with merge loops, upgrades, and custom economies.",
-    ),
-    (
-        "Bread-Factory-Tycoon",
-        "LUAU",
-        "#0ea5e9",
-        "Roblox tycoon in Luau with production lines and modular Rojo structure.",
-    ),
-    (
-        "Fishing_Chef",
-        "GAME+WEB",
-        "#14b8a6",
-        "Roblox fishing and cooking game paired with a web tracking companion.",
+        "pad",
+        "Personal Roblox simulator game built in Lua with merge progression loops and upgrade economies.",
     ),
 ]
 
 OBSOLETE_ASSETS = [
+    "analytics-dark.svg",
+    "analytics-light.svg",
+    "stack-dark.svg",
+    "stack-light.svg",
+    "activity-dark.svg",
+    "activity-light.svg",
+    "card-bread-factory-tycoon-dark.svg",
+    "card-bread-factory-tycoon-light.svg",
+    "card-fishing-chef-dark.svg",
+    "card-fishing-chef-light.svg",
     "dark_mode.svg",
     "light_mode.svg",
     "skyline-dark.svg",
@@ -130,18 +115,17 @@ def fetch_paperbat_downloads() -> int:
         text=True,
         encoding="utf-8",
     )
-    total = 0
-    for rel in json.loads(raw):
-        for asset in rel.get("assets", []):
-            total += int(asset.get("download_count", 0))
-    return total
+    return sum(
+        int(asset.get("download_count", 0))
+        for rel in json.loads(raw)
+        for asset in rel.get("assets", [])
+    )
 
 
 def fetch_avatar_b64(url: str) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     data = urllib.request.urlopen(req, timeout=20).read()
-    img = Image.open(io.BytesIO(data)).convert("RGBA")
-    img = img.resize((168, 168), Image.Resampling.LANCZOS)
+    img = Image.open(io.BytesIO(data)).convert("RGBA").resize((168, 168), Image.Resampling.LANCZOS)
     buf = io.BytesIO()
     img.save(buf, format="PNG", optimize=True)
     return base64.b64encode(buf.getvalue()).decode("ascii")
@@ -156,86 +140,56 @@ def render_previews(out_dir: Path) -> None:
     import resvg_py
 
     def svg_img(name: str, target_w: int) -> Image.Image:
-        raw = (ASSETS / name).read_bytes()
-        png = resvg_py.svg_to_bytes(raw.decode("utf-8"), width=target_w)
+        png = resvg_py.svg_to_bytes((ASSETS / name).read_text(encoding="utf-8"), width=target_w)
         return Image.open(io.BytesIO(png)).convert("RGBA")
 
     for mode in ("dark", "light"):
-        page_bg = THEMES[mode]["page"]
-        width = 1000
-        pad = 24
-        gap = 14
-        rows: list[Image.Image] = []
+        bg = THEMES[mode]["page"]
+        width, pad, gap = 1000, 28, 14
 
-        def row_strip(items: list[tuple[str, int]], item_gap: int = 12) -> Image.Image:
+        def strip(items: list[tuple[str, int]], ig: int = 12) -> Image.Image:
             imgs = [svg_img(n, w) for n, w in items]
-            h = max(im.height for im in imgs)
-            strip = Image.new("RGBA", (width, h), page_bg)
+            row = Image.new("RGBA", (width, max(i.height for i in imgs)), bg)
             cx = 0
             for im in imgs:
-                strip.alpha_composite(im, (cx, 0))
-                cx += im.width + item_gap
-            return strip
+                row.alpha_composite(im, (cx, 0))
+                cx += im.width + ig
+            return row
 
-        rows.append(svg_img(f"hero-{mode}.svg", width))
-        rows.append(
-            row_strip(
+        rows = [
+            svg_img(f"hero-{mode}.svg", width),
+            strip(
                 [
                     (f"dock-repos-{mode}.svg", 241),
                     (f"dock-paperbat-{mode}.svg", 241),
                     (f"dock-linkedin-{mode}.svg", 241),
                     (f"dock-discord-{mode}.svg", 241),
-                ],
-                12,
-            )
-        )
-        rows.append(svg_img(f"analytics-{mode}.svg", width))
-        rows.append(svg_img(f"flagship-paperbat-{mode}.svg", width))
-        rows.append(
-            row_strip(
+                ]
+            ),
+            svg_img(f"flagship-paperbat-{mode}.svg", width),
+            strip([(f"card-rustbat-{mode}.svg", 494), (f"card-fery-{mode}.svg", 494)]),
+            strip([(f"card-rust-z-{mode}.svg", 494), (f"card-bloodup-{mode}.svg", 494)]),
+            strip(
                 [
-                    (f"card-rustbat-{mode}.svg", 325),
-                    (f"card-rust-z-{mode}.svg", 326),
-                    (f"card-fery-{mode}.svg", 325),
-                ],
-                12,
-            )
-        )
-        rows.append(
-            row_strip(
-                [
-                    (f"card-bloodup-{mode}.svg", 494),
                     (f"card-pyblood-{mode}.svg", 494),
-                ],
-                12,
-            )
-        )
-        rows.append(
-            row_strip(
-                [
-                    (f"card-fusion-merge-simulator-{mode}.svg", 325),
-                    (f"card-bread-factory-tycoon-{mode}.svg", 326),
-                    (f"card-fishing-chef-{mode}.svg", 325),
-                ],
-                12,
-            )
-        )
-        rows.append(svg_img(f"stack-{mode}.svg", width))
-        rows.append(svg_img(f"activity-{mode}.svg", width))
-
+                    (f"card-fusion-merge-simulator-{mode}.svg", 494),
+                ]
+            ),
+            svg_img(f"pulse-{mode}.svg", width),
+        ]
         total_h = pad * 2 + sum(r.height for r in rows) + gap * (len(rows) - 1)
-        canvas = Image.new("RGBA", (width + pad * 2, total_h), page_bg)
+        canvas = Image.new("RGBA", (width + pad * 2, total_h), bg)
         cy = pad
         for r in rows:
             canvas.alpha_composite(r, (pad, cy))
             cy += r.height + gap
-        out_path = out_dir / f"preview-{mode}.png"
+        out_path = out_dir / f"preview-glass-{mode}.png"
         canvas.convert("RGB").save(out_path)
         print(f"rendered {out_path} ({canvas.width}x{canvas.height})")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build TargetZero1 profile Bento SVGs")
+    parser = argparse.ArgumentParser(description="Build TargetZero1 glass-pane profile SVGs")
     parser.add_argument("--preview-dir", default=None, help="Optional dir for PNG previews")
     args = parser.parse_args()
 
@@ -249,50 +203,30 @@ def main() -> None:
     paperbat_dl = fetch_paperbat_downloads()
     avatar_b64 = fetch_avatar_b64(data["avatarUrl"])
     by_name = {r["name"]: r for r in data["repositories"]["nodes"]}
-    paperbat_stars = int(by_name["paperbat"]["stargazerCount"])
-    repo_count = int(data["repositories"]["totalCount"])
 
     docks = [
-        ("repos", "Explore Repos", f"{repo_count} public repos", "#e5484d", "repo"),
-        ("paperbat", "Paperbat", f"{fmt_compact(paperbat_stars)} stars / {fmt_compact(paperbat_dl)} dl", "#f97316", "doc"),
-        ("linkedin", "LinkedIn", "in/vijaybrara", "#0ea5e9", "link"),
-        ("discord", "Discord", "TargetZero1", "#6366f1", "chat"),
+        ("repos", "Repositories", "#e5484d", "repo"),
+        ("paperbat", "Paperbat", "#f97316", "doc"),
+        ("linkedin", "LinkedIn", "#0ea5e9", "link"),
+        ("discord", "Discord", "#6366f1", "chat"),
     ]
-
     for mode in ("dark", "light"):
         write_svg(f"hero-{mode}.svg", render_hero(data, avatar_b64, paperbat_dl, mode))
-        for key, label, sub, accent, icon in docks:
-            write_svg(
-                f"dock-{key}-{mode}.svg",
-                render_dock_button(key, label, sub, accent, icon, mode),
-            )
-        write_svg(f"analytics-{mode}.svg", render_analytics(data, mode))
+        for key, label, accent, icon in docks:
+            write_svg(f"dock-{key}-{mode}.svg", render_dock_button(key, label, accent, icon, mode))
         write_svg(
             f"flagship-paperbat-{mode}.svg",
             render_flagship_paperbat(by_name["paperbat"], paperbat_dl, mode),
         )
-        for rname, tag, accent, kind, desc in SYSTEMS_CARDS:
+        for rname, subtitle, accent, kind, desc in SELECTED_WORK:
             slug = rname.lower().replace("_", "-")
             write_svg(
                 f"card-{slug}-{mode}.svg",
-                render_systems_card(by_name[rname], tag, accent, kind, desc, mode),
+                render_project_card(by_name[rname], subtitle, accent, kind, desc, mode),
             )
-        for rname, tag, accent, kind, desc in BLOOD_CARDS:
-            slug = rname.lower().replace("_", "-")
-            write_svg(
-                f"card-{slug}-{mode}.svg",
-                render_blood_card(by_name[rname], tag, accent, kind, desc, mode),
-            )
-        for rname, tag, accent, desc in GAME_CARDS:
-            slug = rname.lower().replace("_", "-")
-            write_svg(
-                f"card-{slug}-{mode}.svg",
-                render_game_card(by_name[rname], tag, accent, desc, mode),
-            )
-        write_svg(f"stack-{mode}.svg", render_stack(mode))
-        write_svg(f"activity-{mode}.svg", render_activity(data, mode))
+        write_svg(f"pulse-{mode}.svg", render_pulse(data, mode))
 
-    print(f"generated SVGs in {ASSETS} (total files: {len(list(ASSETS.glob('*.svg')))})")
+    print(f"generated {len(list(ASSETS.glob('*.svg')))} SVGs in {ASSETS}")
     if args.preview_dir:
         out_dir = Path(args.preview_dir)
         out_dir.mkdir(parents=True, exist_ok=True)

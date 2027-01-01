@@ -1,58 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-label="Paperbat Flagship Project">
-  <defs>
-    <clipPath id="fp-clip-light">
-      <rect x="0.75" y="0.75" width="998.5" height="234.5" rx="20"/>
-    </clipPath>
-    <radialGradient id="fp-g1-light" cx="0.06" cy="0.18" r="0.52">
-      <stop offset="0%" stop-color="#e5484d" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fp-g2-light" cx="0.88" cy="0.86" r="0.48">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <g clip-path="url(#fp-clip-light)">
-    <rect width="1000" height="236" fill="#ffffff"/>
-    <rect width="1000" height="236" fill="url(#fp-g1-light)"/>
-    <rect width="1000" height="236" fill="url(#fp-g2-light)"/>
-    <rect x="0" y="0" width="1000" height="2.8" fill="#e5484d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" width="1000" height="214" role="img" aria-label="Paperbat flagship project">
+  <defs><clipPath id="clip-fp-light"><rect x="0.75" y="0.75" width="998.5" height="212.5" rx="22"/></clipPath><linearGradient id="base-fp-light" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f4f6fa"/></linearGradient><linearGradient id="sheen-fp-light" x1="0" y1="0" x2="0.85" y2="0.9"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/><stop offset="48%" stop-color="#ffffff" stop-opacity="0"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient><linearGradient id="rim-fp-light" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient><radialGradient id="g1-fp-light" cx="0.1" cy="0.08" r="0.58"><stop offset="0%" stop-color="#e5484d" stop-opacity="0.11"/><stop offset="100%" stop-color="#e5484d" stop-opacity="0"/></radialGradient><radialGradient id="g2-fp-light" cx="0.92" cy="0.92" r="0.54"><stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.08"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient></defs>
+  <g clip-path="url(#clip-fp-light)"><rect width="1000" height="214" fill="url(#base-fp-light)"/><rect width="1000" height="214" fill="url(#g1-fp-light)"/><rect width="1000" height="214" fill="url(#g2-fp-light)"/><rect width="1000" height="214" fill="url(#sheen-fp-light)"/><rect x="0" y="0.75" width="1000" height="1.2" fill="url(#rim-fp-light)"/>
 
-    <rect x="30" y="28" width="186" height="24" rx="12" fill="#e5484d" fill-opacity="0.15" stroke="#e5484d" stroke-opacity="0.38" stroke-width="0.9"/>
-    <path transform="translate(42.0,34.0) scale(0.68)" fill="#e5484d" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-    <text x="56" y="43.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.2" font-weight="700" letter-spacing="0.6" fill="#e5484d">FLAGSHIP &#183; #1 STARRED</text>
+  <text x="36" y="42" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.8" font-weight="700" letter-spacing="0.8" fill="#e5484d">FLAGSHIP  &#183;  RUST DESKTOP APP</text>
+  <rect x="36" y="58" width="38" height="38" rx="11" fill="#e5484d" fill-opacity="0.14" stroke="#e5484d" stroke-opacity="0.32" stroke-width="1"/>
+  <g transform="translate(45.6,67.6) scale(1.18)" fill="none" stroke="#e5484d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h5.5L13 5.5V14H4z"/><path d="M9.5 2v3.5H13M6.2 8.5h4.6M6.2 11h3.2"/></g>
+  <text x="88" y="87" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#0f172a">paperbat</text>
 
-    <rect x="30" y="66" width="42" height="42" rx="12" fill="#e5484d" fill-opacity="0.15" stroke="#e5484d" stroke-opacity="0.35" stroke-width="1"/>
-    <g transform="translate(40.8,76.8) scale(1.28)" fill="none" stroke="#e5484d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h5.5L13 5.5V14H4z"/><path d="M9.5 2v3.5H13M6.2 8.5h4.6M6.2 11h3.2"/></g>
-    <text x="84" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.8" fill="#09090b">paperbat</text>
-    <text x="84" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.4" fill="#71717a">Rust &#183; Tauri 2 &#183; Leptos WASM &#183; Offline OCR</text>
+  <text x="36" y="122" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" fill="#5a6577">Free, offline PDF editor in pure Rust. Edit, sign, redact, and OCR</text>
+  <text x="36" y="143" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" fill="#5a6577">with a 7.23 MB Tauri + Leptos app, 46 CLI commands, and 44 MCP tools.</text>
 
-    <text x="30" y="136" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#52525b">Free, offline PDF editor built in pure Rust. Edit, sign, redact, OCR, and</text>
-    <text x="30" y="156" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#52525b">automate PDFs with a 7.23 MB app, 46-command CLI, and 44-tool MCP.</text>
+  <path transform="translate(36.0,171.0) scale(0.78)" fill="#eab308" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+  <text x="53" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="12" font-weight="700" fill="#0f172a">1,668</text>
+  <path transform="translate(109.0,171.0) scale(0.78)" fill="#5a6577" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/>
+  <text x="125" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="12" font-weight="600" fill="#5a6577">126</text>
+  <g transform="translate(167.6,170.6) scale(0.8)" fill="none" stroke="#10b981" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v7.8M5 7.4L8 10.5l3-3.1M2.8 13.2h10.4"/></g>
+  <text x="187" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="12" font-weight="700" fill="#10b981">24.2k</text>
+  <circle cx="246" cy="177.5" r="4.2" fill="#e09f74"/>
+  <text x="256" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="12" fill="#5a6577">Rust</text>
 
-    <!-- Metric pills -->
-    <rect x="30" y="178" width="84" height="30" rx="9" fill="#f3f4f8" stroke="#e2e4ea" stroke-width="0.9"/>
-    <path transform="translate(42.0,187.0) scale(0.72)" fill="#eab308" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-    <text x="57" y="197" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="700" fill="#09090b">1,667</text>
+  <rect x="406" y="162" width="136" height="32" rx="10" fill="#ffffff" stroke="#d5dce8" stroke-width="1"/>
+  <text x="466" y="182" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#0f172a">Explore repo</text>
+  <g transform="translate(518.0,172.0)" fill="none" stroke="#5a6577" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M4.5 2H10v5.5"/></g>
 
-    <rect x="122" y="178" width="68" height="30" rx="9" fill="#f3f4f8" stroke="#e2e4ea" stroke-width="0.9"/>
-    <path transform="translate(133.0,187.0) scale(0.72)" fill="#52525b" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/>
-    <text x="148" y="197" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#27272a">126</text>
-
-    <rect x="198" y="178" width="96" height="30" rx="9" fill="#f3f4f8" stroke="#e2e4ea" stroke-width="0.9"/>
-    <g transform="translate(207.9,186.9) scale(0.76)" fill="none" stroke="#10b981" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v7.8M5 7.4L8 10.5l3-3.1M2.8 13.2h10.4"/></g>
-    <text x="226" y="197" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="700" fill="#10b981">24.2k</text>
-
-    <rect x="302" y="178" width="84" height="30" rx="9" fill="#f3f4f8" stroke="#e2e4ea" stroke-width="0.9"/>
-    <circle cx="319" cy="193" r="4.2" fill="#e09f74"/>
-    <text x="331" y="197" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#27272a">Rust</text>
-
-    <rect x="394" y="178" width="144" height="30" rx="9" fill="#e5484d"/>
-    <text x="456" y="197" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">Explore repo</text>
-    <g transform="translate(513.0,187.0)" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M4.5 2H10v5.5"/></g>
-
-    <rect x="576" y="26" width="394" height="184" rx="14" fill="#f1f3f9" stroke="#e2e4ea" stroke-width="1.1"/><rect x="576" y="26" width="394" height="28" rx="14" fill="#e5e8f0"/><rect x="576" y="42" width="394" height="12" fill="#e5e8f0"/><circle cx="593" cy="40" r="3.6" fill="#ef4444"/><circle cx="605" cy="40" r="3.6" fill="#f59e0b"/><circle cx="617" cy="40" r="3.6" fill="#22c55e"/><rect x="646" y="33" width="174" height="14" rx="7" fill="#f3f4f8" stroke="#e2e4ea" stroke-width="0.8"/><text x="733" y="43" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.8" fill="#52525b">paperbat  &#183;  contract.pdf</text><rect x="880" y="32" width="76" height="16" rx="8" fill="#e5484d" fill-opacity="0.18"/><text x="918" y="42.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.5" font-weight="600" fill="#e5484d">7.23 MB</text><rect x="588" y="64" width="52" height="134" rx="8" fill="#f3f4f8" stroke="#eceef3" stroke-width="0.8"/><rect x="596" y="72" width="36" height="36" rx="4" fill="#ffffff" stroke="#e5484d" stroke-width="1.3"/><rect x="601" y="80" width="26" height="2.5" rx="1" fill="#e5484d"/><rect x="601" y="86" width="20" height="2" rx="1" fill="#cbd5e1"/><rect x="601" y="92" width="23" height="2" rx="1" fill="#cbd5e1"/><rect x="596" y="114" width="36" height="36" rx="4" fill="#ffffff" fill-opacity="0.72"/><rect x="601" y="122" width="24" height="2" rx="1" fill="#cbd5e1"/><rect x="601" y="128" width="18" height="2" rx="1" fill="#cbd5e1"/><rect x="596" y="156" width="36" height="34" rx="4" fill="#ffffff" fill-opacity="0.5"/><rect x="652" y="64" width="206" height="134" rx="8" fill="#f3f4f8" stroke="#eceef3" stroke-width="0.8"/><rect x="678" y="73" width="154" height="116" rx="5" fill="#ffffff"/><rect x="692" y="85" width="76" height="5" rx="2" fill="#e5484d" fill-opacity="0.88"/><rect x="692" y="96" width="126" height="3" rx="1.5" fill="#cbd5e1"/><rect x="692" y="104" width="112" height="3" rx="1.5" fill="#cbd5e1"/><rect x="692" y="112" width="120" height="3" rx="1.5" fill="#cbd5e1"/><rect x="692" y="124" width="126" height="24" rx="4" fill="#e5484d" fill-opacity="0.12" stroke="#e5484d" stroke-opacity="0.55" stroke-width="1"/><path d="M704 140 C714 128, 722 146, 734 134 C742 126, 750 142, 762 135 C772 130, 780 139, 792 134" fill="none" stroke="#e5484d" stroke-width="1.8" stroke-linecap="round"/><rect x="692" y="158" width="90" height="3" rx="1.5" fill="#cbd5e1"/><rect x="692" y="166" width="108" height="3" rx="1.5" fill="#cbd5e1"/><rect x="869" y="64" width="89" height="134" rx="8" fill="#f3f4f8" stroke="#eceef3" stroke-width="0.8"/><text x="879" y="80" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.2" font-weight="700" fill="#71717a">TOOLS</text><rect x="879" y="88" width="69" height="16" rx="4" fill="#e5484d" fill-opacity="0.18"/><text x="913" y="99" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.2" fill="#e5484d">OCR Offline</text><rect x="879" y="110" width="69" height="16" rx="4" fill="#eef0f5"/><text x="913" y="121" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.2" fill="#52525b">46 CLI cmds</text><rect x="879" y="132" width="69" height="16" rx="4" fill="#eef0f5"/><text x="913" y="143" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.2" fill="#52525b">44 MCP tools</text><rect x="879" y="154" width="69" height="16" rx="4" fill="#eef0f5"/><text x="913" y="165" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7.2" fill="#52525b">Sign &amp; Redact</text><circle cx="887" cy="183" r="3" fill="#10b981"/><text x="895" y="186" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="7" fill="#10b981">100% Local</text>
-  </g>
-  <rect x="0.75" y="0.75" width="998.5" height="234.5" rx="20" fill="none" stroke="#e2e4ea" stroke-width="1.2"/>
+  <!-- Minimalist floating glass sheet illustration -->
+  <rect x="614" y="34" width="322" height="148" rx="18" fill="#eef2f8" fill-opacity="0.72" stroke="#dfe4ed" stroke-width="1"/>
+  <rect x="646" y="50" width="236" height="114" rx="10" fill="#ffffff" stroke="#dfe4ed" stroke-width="0.9"/>
+  <rect x="668" y="69" width="84" height="6" rx="3" fill="#e5484d" fill-opacity="0.82"/>
+  <rect x="668" y="84" width="186" height="4" rx="2" fill="#cbd5e1" fill-opacity="0.75"/>
+  <rect x="668" y="95" width="154" height="4" rx="2" fill="#cbd5e1" fill-opacity="0.6"/>
+  <path d="M674 134 C692 114, 708 144, 730 124 C746 110, 760 138, 784 126 C800 118, 814 132, 836 123" fill="none" stroke="#e5484d" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="708" y="149" width="248" height="30" rx="15" fill="#ffffff" stroke="#dfe4ed" stroke-width="1"/>
+  <circle cx="728" cy="164" r="3.5" fill="#10b981"/>
+  <text x="740" y="167.8" font-family="'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.2" font-weight="600" fill="#334155">7.23 MB  &#183;  Offline OCR  &#183;  MCP</text>
+  </g><rect x="0.75" y="0.75" width="998.5" height="212.5" rx="22" fill="none" stroke="#dfe4ed" stroke-width="1"/>
 </svg>

@@ -7,69 +7,53 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-repos-light.svg" /><img src="./assets/dock-repos-dark.svg" width="24.2%" alt="Explore Repos" /></picture></a>
+  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-repos-light.svg" /><img src="./assets/dock-repos-dark.svg" width="24.2%" alt="Repositories" /></picture></a>
   <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-paperbat-light.svg" /><img src="./assets/dock-paperbat-dark.svg" width="24.2%" alt="Paperbat" /></picture></a>
   <a href="https://www.linkedin.com/in/vijaybrara/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-linkedin-light.svg" /><img src="./assets/dock-linkedin-dark.svg" width="24.2%" alt="LinkedIn" /></picture></a>
   <a href="https://discord.com/users/328461326463991808"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-discord-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-discord-light.svg" /><img src="./assets/dock-discord-dark.svg" width="24.2%" alt="Discord" /></picture></a>
 </p>
 
+<br />
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg" />
-    <img src="./assets/analytics-dark.svg" width="100%" alt="Commit velocity, language breakdown, and binary footprint" />
-  </picture>
+  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/flagship-paperbat-light.svg" /><img src="./assets/flagship-paperbat-dark.svg" width="100%" alt="Paperbat" /></picture></a>
 </p>
 
-### Featured Work
+### Selected Work
 
 <p align="center">
-  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/flagship-paperbat-light.svg" /><img src="./assets/flagship-paperbat-dark.svg" width="100%" alt="Paperbat - Flagship offline Rust PDF editor" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/TargetZero1/rustbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rustbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rustbat-light.svg" /><img src="./assets/card-rustbat-dark.svg" width="32.4%" alt="Rustbat" /></picture></a>
-  <a href="https://github.com/TargetZero1/rust-z"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-z-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-z-light.svg" /><img src="./assets/card-rust-z-dark.svg" width="32.4%" alt="Rust-Z" /></picture></a>
-  <a href="https://github.com/TargetZero1/fery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fery-light.svg" /><img src="./assets/card-fery-dark.svg" width="32.4%" alt="Fery" /></picture></a>
+  <a href="https://github.com/TargetZero1/rustbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rustbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rustbat-light.svg" /><img src="./assets/card-rustbat-dark.svg" width="49.2%" alt="Rustbat" /></picture></a>
+  <a href="https://github.com/TargetZero1/fery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fery-light.svg" /><img src="./assets/card-fery-dark.svg" width="49.2%" alt="Fery" /></picture></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/TargetZero1/rust-z"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-z-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-z-light.svg" /><img src="./assets/card-rust-z-dark.svg" width="49.2%" alt="Rust-Z" /></picture></a>
   <a href="https://github.com/TargetZero1/bloodup"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bloodup-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bloodup-light.svg" /><img src="./assets/card-bloodup-dark.svg" width="49.2%" alt="BloodUp" /></picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/TargetZero1/pyblood"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pyblood-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pyblood-light.svg" /><img src="./assets/card-pyblood-dark.svg" width="49.2%" alt="PyBlood" /></picture></a>
+  <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="49.2%" alt="Fusion Merge Simulator" /></picture></a>
 </p>
 
-### Games &amp; Interactive
-
-<p align="center">
-  <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="32.4%" alt="Fusion Merge Simulator" /></picture></a>
-  <a href="https://github.com/TargetZero1/Bread-Factory-Tycoon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bread-factory-tycoon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bread-factory-tycoon-light.svg" /><img src="./assets/card-bread-factory-tycoon-dark.svg" width="32.4%" alt="Bread Factory Tycoon" /></picture></a>
-  <a href="https://github.com/TargetZero1/Fishing_Chef"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fishing-chef-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fishing-chef-light.svg" /><img src="./assets/card-fishing-chef-dark.svg" width="32.4%" alt="Fishing Chef" /></picture></a>
-</p>
-
-### Stack &amp; Activity
+<br />
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" width="100%" alt="Tech stack across systems, game dev, web, and tooling" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-    <img src="./assets/activity-dark.svg" width="100%" alt="Contribution activity heatmap" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-light.svg" />
+    <img src="./assets/pulse-dark.svg" width="100%" alt="Languages and recent activity" />
   </picture>
 </p>
 
 <details>
-<summary><b>More repositories &amp; shipped web apps</b></summary>
+<summary><b>More repositories &amp; shipped apps</b></summary>
 <br />
 
 | Project | Category | Stack |
 | :--- | :--- | :--- |
+| [Bread-Factory-Tycoon](https://github.com/TargetZero1/Bread-Factory-Tycoon) | Roblox tycoon with modular Rojo setup | Luau |
+| [Fishing_Chef](https://github.com/TargetZero1/Fishing_Chef) | Roblox fishing &amp; cooking game + web app | Blade, Luau |
 | [BUMDes](https://github.com/TargetZero1/BUMDes) | Village enterprise web platform | JavaScript, PostgreSQL |
 | [FFS_Roblox](https://github.com/TargetZero1/FFS_Roblox) | Roblox gameplay systems | Lua, Python |
 | [OGS-Roblox](https://github.com/TargetZero1/OGS-Roblox) | Roblox simulator systems | Lua |
@@ -81,6 +65,6 @@
 | [SalesCraft-Pro](https://github.com/TargetZero1/SalesCraft-Pro) | Sales management system | Java, JS |
 | [Lemonade_Android](https://github.com/TargetZero1/Lemonade_Android) | Android mobile app | Kotlin |
 
-New tools, games, and web builds ship regularly. [Browse all repositories &rarr;](https://github.com/TargetZero1?tab=repositories&sort=pushed)
+[Browse all repositories sorted by latest push &rarr;](https://github.com/TargetZero1?tab=repositories&sort=pushed)
 
 </details>
