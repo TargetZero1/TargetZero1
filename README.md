@@ -1,41 +1,74 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img src="./assets/header-dark.svg" width="100%" alt="Vijaypal Singh Brara (@TargetZero1)" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Vijaypal Singh Brara (@TargetZero1)" />
   </picture>
 </p>
 
-<p align="left">
-  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed">Repositories</a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/TargetZero1/paperbat">Paperbat</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/vijaybrara/">LinkedIn</a> &nbsp;&middot;&nbsp;
-  <a href="https://discord.com/users/328461326463991808">Discord</a>
+<p align="center">
+  <a href="https://github.com/TargetZero1?tab=repositories&amp;sort=pushed"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-repos-light.svg" /><img src="./assets/dock-repos-dark.svg" width="24.2%" alt="Repositories" /></picture></a>
+  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-paperbat-light.svg" /><img src="./assets/dock-paperbat-dark.svg" width="24.2%" alt="Paperbat" /></picture></a>
+  <a href="https://www.linkedin.com/in/vijaybrara/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-linkedin-light.svg" /><img src="./assets/dock-linkedin-dark.svg" width="24.2%" alt="LinkedIn" /></picture></a>
+  <a href="https://discord.com/users/328461326463991808"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock-discord-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock-discord-light.svg" /><img src="./assets/dock-discord-dark.svg" width="24.2%" alt="Discord" /></picture></a>
 </p>
 
-Software and game engineer studying at **Universitas Negeri Malang**. I build small, local-first desktop and CLI tools in Rust, tooling for the Blood language, games in Roblox, Godot, and Unity, and full-stack web apps.
+<br />
 
-### Selected Projects
+<p align="center">
+  <a href="https://github.com/TargetZero1/paperbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-paperbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/flagship-paperbat-light.svg" /><img src="./assets/flagship-paperbat-dark.svg" width="100%" alt="Paperbat" /></picture></a>
+</p>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [paperbat](https://github.com/TargetZero1/paperbat) | Offline PDF editor (7.23 MB app, 46 CLI cmds, 44 MCP tools, OCR) | Rust, Tauri, Leptos, WASM |
-| [rustbat](https://github.com/TargetZero1/rustbat) | Zero-UAC MITM HTTP/2, gRPC, WebSocket &amp; AI traffic studio (3.58 MB) | Rust, Tauri |
-| [rust-z](https://github.com/TargetZero1/rust-z) | Zero-driver Windows hardware studio (5.27 MB, 3D PBR, sensors) | Rust, Tauri |
-| [fery](https://github.com/TargetZero1/fery) | Pure-Rust SFTP, S3 &amp; Cloudflare R2 file transfer studio | Rust |
-| [bloodup](https://github.com/TargetZero1/bloodup) | Cross-platform Blood toolchain manager, doctor &amp; GitHub Action | Rust, TypeScript |
-| [pyblood](https://github.com/TargetZero1/pyblood) | PEP 517/660 backend compiling Blood into Python `abi3` wheels | Python, C11, Blood |
-| [glassjar](https://github.com/TargetZero1/glassjar) | Local zero-UAC sandbox and secret trap for untrusted code | Rust |
-| [bloodshell](https://github.com/TargetZero1/bloodshell) | Structured shell and GPU desktop terminal with shaders &amp; MCP | Rust |
-| [Fusion-Merge-Simulator](https://github.com/TargetZero1/Fusion-Merge-Simulator) | Roblox simulator with merge loops and upgrade economies | Lua, Roblox |
-| [Bread-Factory-Tycoon](https://github.com/TargetZero1/Bread-Factory-Tycoon) | Roblox tycoon with production lines and modular Rojo setup | Luau, Rojo |
+### Selected Work
+
+<p align="center">
+  <a href="https://github.com/TargetZero1/rustbat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rustbat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rustbat-light.svg" /><img src="./assets/card-rustbat-dark.svg" width="49.2%" alt="Rustbat" /></picture></a>
+  <a href="https://github.com/TargetZero1/fery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fery-light.svg" /><img src="./assets/card-fery-dark.svg" width="49.2%" alt="Fery" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TargetZero1/rust-z"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-z-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-z-light.svg" /><img src="./assets/card-rust-z-dark.svg" width="49.2%" alt="Rust-Z" /></picture></a>
+  <a href="https://github.com/TargetZero1/bloodup"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bloodup-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-bloodup-light.svg" /><img src="./assets/card-bloodup-dark.svg" width="49.2%" alt="BloodUp" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TargetZero1/pyblood"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pyblood-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pyblood-light.svg" /><img src="./assets/card-pyblood-dark.svg" width="49.2%" alt="PyBlood" /></picture></a>
+  <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="49.2%" alt="Fusion Merge Simulator" /></picture></a>
+</p>
+
+### Languages &amp; Tools
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=dark" height="96" alt="Languages and tools" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Also: Luau &middot; Roblox &middot; Rojo &middot; GDScript &middot; Blood &middot; Leptos &middot; Next.js &middot; Tailwind &middot; SQLite &middot; Git &middot; MCP</sub>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-light.svg" />
+    <img src="./assets/pulse-dark.svg" width="100%" alt="Languages and activity" />
+  </picture>
+</p>
 
 <details>
-<summary>More repositories</summary>
+<summary><b>More repositories</b></summary>
 <br />
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [glassjar](https://github.com/TargetZero1/glassjar) | Local zero-UAC sandbox and secret trap for untrusted code | Rust |
+| [bloodshell](https://github.com/TargetZero1/bloodshell) | Structured shell and GPU desktop terminal with shaders &amp; MCP | Rust |
+| [Bread-Factory-Tycoon](https://github.com/TargetZero1/Bread-Factory-Tycoon) | Roblox tycoon with production lines and modular Rojo setup | Luau, Rojo |
 | [Fishing_Chef](https://github.com/TargetZero1/Fishing_Chef) | Roblox fishing &amp; cooking game + web companion | Blade, Luau |
 | [BUMDes](https://github.com/TargetZero1/BUMDes) | Village enterprise web platform | JavaScript, PostgreSQL |
 | [FFS_Roblox](https://github.com/TargetZero1/FFS_Roblox) | Roblox gameplay systems | Lua, Python |
@@ -49,68 +82,3 @@ Software and game engineer studying at **Universitas Negeri Malang**. I build sm
 | [Lemonade_Android](https://github.com/TargetZero1/Lemonade_Android) | Android mobile app | Kotlin |
 
 </details>
-
-### Languages &amp; Tools
-
-**Languages**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,java,kotlin,html,css,sass,bash,powershell,wasm&amp;perline=17&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,java,kotlin,html,css,sass,bash,powershell,wasm&amp;perline=17&amp;theme=light" />
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,java,kotlin,html,css,sass,bash,powershell,wasm&amp;perline=17&amp;theme=dark" height="36" alt="Languages" />
-</picture>
-
-<sub>Also: Luau &middot; GDScript &middot; Blood &middot; Blade &middot; SQL / PLpgSQL</sub>
-
-**Game Dev &amp; 3D**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=robloxstudio,godot,unity,blender,threejs,figma,ps&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=robloxstudio,godot,unity,blender,threejs,figma,ps&amp;theme=light" />
-  <img src="https://skillicons.dev/icons?i=robloxstudio,godot,unity,blender,threejs,figma,ps&amp;theme=dark" height="36" alt="Game Dev and 3D" />
-</picture>
-
-<sub>Also: Roblox &middot; Rojo &middot; wgpu / WebGL2 &middot; 3D PBR</sub>
-
-**Frameworks &amp; Web**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri,electron,react,vue,nextjs,nodejs,express,bun,vite,tailwind,bootstrap,laravel,fastapi,flask,prisma,graphql&amp;perline=16&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tauri,electron,react,vue,nextjs,nodejs,express,bun,vite,tailwind,bootstrap,laravel,fastapi,flask,prisma,graphql&amp;perline=16&amp;theme=light" />
-  <img src="https://skillicons.dev/icons?i=tauri,electron,react,vue,nextjs,nodejs,express,bun,vite,tailwind,bootstrap,laravel,fastapi,flask,prisma,graphql&amp;perline=16&amp;theme=dark" height="36" alt="Frameworks and Web" />
-</picture>
-
-<sub>Also: Leptos &middot; Inertia.js &middot; Playwright</sub>
-
-**Databases, Cloud &amp; Tools**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,supabase,firebase,cloudflare,docker,nginx,windows,linux,ubuntu,git,github,githubactions,vscode,visualstudio,idea,androidstudio,postman,cmake,gradle,npm,pnpm,yarn,obsidian,md&amp;perline=14&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,supabase,firebase,cloudflare,docker,nginx,windows,linux,ubuntu,git,github,githubactions,vscode,visualstudio,idea,androidstudio,postman,cmake,gradle,npm,pnpm,yarn,obsidian,md&amp;perline=14&amp;theme=light" />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,supabase,firebase,cloudflare,docker,nginx,windows,linux,ubuntu,git,github,githubactions,vscode,visualstudio,idea,androidstudio,postman,cmake,gradle,npm,pnpm,yarn,obsidian,md&amp;perline=14&amp;theme=dark" height="76" alt="Databases, Cloud and Tools" />
-</picture>
-
-<sub>Also: MCP &middot; FFmpeg &middot; Scoop &middot; Winget</sub>
-
-### Activity &amp; Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-    <img src="./assets/activity-dark.svg" width="100%" alt="Contribution activity" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img src="./assets/stats-dark.svg" width="49%" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
-    <img src="./assets/langs-dark.svg" width="49%" alt="Most used languages" />
-  </picture>
-</p>
