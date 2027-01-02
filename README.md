@@ -36,18 +36,12 @@
   <a href="https://github.com/TargetZero1/Fusion-Merge-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fusion-merge-simulator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fusion-merge-simulator-light.svg" /><img src="./assets/card-fusion-merge-simulator-dark.svg" width="49.2%" alt="Fusion Merge Simulator" /></picture></a>
 </p>
 
-### Languages &amp; Tools
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=rust,c,cpp,cs,lua,py,ts,js,php,kotlin,robloxstudio,godot,unity,blender,laravel,react,vue,tauri,postgres,docker&amp;perline=10&amp;theme=dark" height="96" alt="Languages and tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+    <img src="./assets/skills-dark.svg" width="100%" alt="Languages and Tools: Rust, C, C++, C#, Lua, Python, TypeScript, JavaScript, PHP, Java, Kotlin, HTML, CSS, Bash, Roblox Studio, Godot, Unity, Blender, Laravel, React, Vue, Next.js, Tauri, Tailwind, PostgreSQL, SQLite, Docker, Git" />
   </picture>
-</p>
-
-<p align="center">
-  <sub>Also: Luau &middot; Roblox &middot; Rojo &middot; GDScript &middot; Blood &middot; Leptos &middot; Next.js &middot; Tailwind &middot; SQLite &middot; Git &middot; MCP</sub>
 </p>
 
 <br />

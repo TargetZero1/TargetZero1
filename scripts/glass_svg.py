@@ -13,67 +13,77 @@ MONO = "'SF Mono', 'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace"
 THEMES: dict[str, dict[str, Any]] = {
     "dark": {
         "page": "#0d1117",
-        "pane_a": "#1c1f26",
-        "pane_b": "#111318",
-        "sheen_a": 0.10,
+        "pane_a": "#2c313d",
+        "pane_m": "#1b1f28",
+        "pane_b": "#12141a",
+        "sheen_a": 0.21,
+        "sheen_m": 0.07,
         "sheen_b": 0.0,
-        "ambient": 0.06,
-        "rim": 0.30,
-        "border": "#2f333d",
-        "divider": "#252932",
-        "fg": "#f5f5f7",
-        "fg2": "#d4d4d8",
-        "muted": "#a1a1aa",
-        "dim": "#71717a",
+        "ambient": 0.18,
+        "rim": 0.52,
+        "brd_a": "rgba(255,255,255,0.44)",
+        "brd_m": "rgba(203,210,224,0.18)",
+        "brd_b": "rgba(255,255,255,0.22)",
+        "border": "#3c4252",
+        "divider": "#323744",
+        "fg": "#ffffff",
+        "fg2": "#e4e7ee",
+        "muted": "#b2b9c7",
+        "dim": "#858d9d",
         "tile_fill": "#ffffff",
-        "tile_fill_op": 0.065,
+        "tile_fill_op": 0.12,
         "tile_stroke": "#ffffff",
-        "tile_stroke_op": 0.14,
-        "glyph": "#e4e4e7",
-        "btn_bg": "#252831",
-        "btn_border": "#3c414d",
-        "win_bg": "#15171d",
-        "win_bar": "#1f222b",
-        "win_dot": "#52525b",
-        "win_page": "#f4f4f5",
-        "win_ink": "#27272a",
-        "win_line": "#d4d4d8",
-        "bar_bg": "#23262f",
-        "ramp": ["#f5f5f7", "#d4d4d8", "#a1a1aa", "#71717a", "#52525b"],
-        "heat": ["#1a1d24", "#323640", "#525866", "#8d95a5", "#e4e7ec"],
-        "heat_stroke": "#252933",
+        "tile_stroke_op": 0.28,
+        "glyph": "#ffffff",
+        "btn_bg": "#323744",
+        "btn_border": "#525a6c",
+        "win_bg": "#181b23",
+        "win_bar": "#262b36",
+        "win_dot": "#7c8496",
+        "win_page": "#f8fafc",
+        "win_ink": "#1e222b",
+        "win_line": "#cbd5e1",
+        "bar_bg": "#2b303c",
+        "ramp": ["#ffffff", "#d8dde7", "#aeb5c4", "#7e8698", "#555d6e"],
+        "heat": ["#232732", "#3f4656", "#697287", "#a5aec0", "#f4f6fa"],
+        "heat_stroke": "#2f3542",
     },
     "light": {
         "page": "#ffffff",
         "pane_a": "#ffffff",
-        "pane_b": "#f2f3f7",
-        "sheen_a": 0.78,
+        "pane_m": "#f4f6fa",
+        "pane_b": "#e2e6ef",
+        "sheen_a": 0.88,
+        "sheen_m": 0.32,
         "sheen_b": 0.0,
-        "ambient": 0.035,
-        "rim": 0.96,
-        "border": "#dfe2ea",
-        "divider": "#e6e8ef",
-        "fg": "#111216",
-        "fg2": "#3f3f46",
-        "muted": "#52525b",
-        "dim": "#71717a",
-        "tile_fill": "#000000",
-        "tile_fill_op": 0.04,
-        "tile_stroke": "#000000",
-        "tile_stroke_op": 0.10,
-        "glyph": "#27272a",
+        "ambient": 0.025,
+        "rim": 0.98,
+        "brd_a": "rgba(255,255,255,0.95)",
+        "brd_m": "rgba(205,211,223,0.9)",
+        "brd_b": "rgba(180,188,204,0.85)",
+        "border": "#cdd3df",
+        "divider": "#d6dce6",
+        "fg": "#0f1117",
+        "fg2": "#343945",
+        "muted": "#525866",
+        "dim": "#6d7483",
+        "tile_fill": "#ffffff",
+        "tile_fill_op": 0.72,
+        "tile_stroke": "#c4cad7",
+        "tile_stroke_op": 0.85,
+        "glyph": "#1f232b",
         "btn_bg": "#ffffff",
-        "btn_border": "#d4d7df",
-        "win_bg": "#eceef3",
-        "win_bar": "#e2e5ec",
-        "win_dot": "#a1a1aa",
+        "btn_border": "#c6ccd8",
+        "win_bg": "#eef1f6",
+        "win_bar": "#e1e5ed",
+        "win_dot": "#9aa3b2",
         "win_page": "#ffffff",
         "win_ink": "#18181b",
         "win_line": "#cbd5e1",
-        "bar_bg": "#e4e6ed",
-        "ramp": ["#111216", "#3f3f46", "#6b7280", "#9ca3af", "#d1d5db"],
-        "heat": ["#eceef2", "#cfd4dc", "#9ca3af", "#52525b", "#18181b"],
-        "heat_stroke": "#d8dbe3",
+        "bar_bg": "#dce1eb",
+        "ramp": ["#111318", "#3b414f", "#6a7284", "#9aa3b4", "#cdd3df"],
+        "heat": ["#e4e7ee", "#c5cbd6", "#8d95a6", "#4e5566", "#161920"],
+        "heat_stroke": "#d2d7e2",
     },
 }
 
@@ -114,21 +124,31 @@ def validate_svg(svg_text: str, name: str) -> None:
 
 
 def _glass_defs(uid: str, t: dict[str, Any], w: int, h: int, rx: int) -> str:
-    amb_col = "#ffffff" if t["page"] == "#0d1117" else "#000000"
+    amb_col = "#ffffff" if t["page"] == "#0d1117" else "#ffffff"
+    b1 = ("#ffffff", 0.44) if t["page"] == "#0d1117" else ("#e6eaf2", 1.0)
+    b2 = ("#cbd2e0", 0.18) if t["page"] == "#0d1117" else ("#cdd3df", 1.0)
+    b3 = ("#ffffff", 0.22) if t["page"] == "#0d1117" else ("#b8c0cf", 1.0)
     return (
         f'<clipPath id="cp-{uid}"><rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="{rx}"/></clipPath>'
         f'<linearGradient id="bg-{uid}" x1="0" y1="0" x2="1" y2="1">'
-        f'<stop offset="0%" stop-color="{t["pane_a"]}"/><stop offset="100%" stop-color="{t["pane_b"]}"/></linearGradient>'
-        f'<linearGradient id="sh-{uid}" x1="0" y1="0" x2="0.82" y2="0.85">'
+        f'<stop offset="0%" stop-color="{t["pane_a"]}"/>'
+        f'<stop offset="55%" stop-color="{t["pane_m"]}"/>'
+        f'<stop offset="100%" stop-color="{t["pane_b"]}"/></linearGradient>'
+        f'<linearGradient id="sh-{uid}" x1="0" y1="0" x2="0.88" y2="0.92">'
         f'<stop offset="0%" stop-color="#ffffff" stop-opacity="{t["sheen_a"]}"/>'
-        f'<stop offset="46%" stop-color="#ffffff" stop-opacity="{t["sheen_b"]}"/></linearGradient>'
-        f'<radialGradient id="am-{uid}" cx="0.16" cy="0.06" r="0.62">'
+        f'<stop offset="38%" stop-color="#e5e9f2" stop-opacity="{t["sheen_m"]}"/>'
+        f'<stop offset="78%" stop-color="#ffffff" stop-opacity="{t["sheen_b"]}"/></linearGradient>'
+        f'<radialGradient id="am-{uid}" cx="0.12" cy="0.04" r="0.68">'
         f'<stop offset="0%" stop-color="{amb_col}" stop-opacity="{t["ambient"]}"/>'
         f'<stop offset="100%" stop-color="{amb_col}" stop-opacity="0"/></radialGradient>'
         f'<linearGradient id="rm-{uid}" x1="0" y1="0" x2="1" y2="0">'
         '<stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>'
         f'<stop offset="50%" stop-color="#ffffff" stop-opacity="{t["rim"]}"/>'
         '<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient>'
+        f'<linearGradient id="bd-{uid}" x1="0" y1="0" x2="1" y2="1">'
+        f'<stop offset="0%" stop-color="{b1[0]}" stop-opacity="{b1[1]}"/>'
+        f'<stop offset="52%" stop-color="{b2[0]}" stop-opacity="{b2[1]}"/>'
+        f'<stop offset="100%" stop-color="{b3[0]}" stop-opacity="{b3[1]}"/></linearGradient>'
     )
 
 
@@ -138,14 +158,19 @@ def _glass_open(uid: str, w: int, h: int) -> str:
         f'<rect width="{w}" height="{h}" fill="url(#bg-{uid})"/>'
         f'<rect width="{w}" height="{h}" fill="url(#am-{uid})"/>'
         f'<rect width="{w}" height="{h}" fill="url(#sh-{uid})"/>'
-        f'<rect x="0" y="0.75" width="{w}" height="1.2" fill="url(#rm-{uid})"/>'
+        f'<rect x="0" y="0.75" width="{w}" height="1.5" fill="url(#rm-{uid})"/>'
     )
 
 
 def _glass_close(t: dict[str, Any], w: int, h: int, rx: int) -> str:
+    uid = f"bd-{w}-{h}-{rx}"
+    _ = uid
     return (
         f'</g><rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="{rx}" '
-        f'fill="none" stroke="{t["border"]}" stroke-width="1"/>'
+        f'fill="none" stroke="{t["border"]}" stroke-width="1.05"/>'
+        f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="{max(4, rx - 1)}" '
+        'fill="none" stroke="#ffffff" stroke-opacity="'
+        f'{"0.10" if t["page"] == "#0d1117" else "0.85"}" stroke-width="0.7"/>'
     )
 
 

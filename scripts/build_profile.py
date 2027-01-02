@@ -7,12 +7,18 @@ import argparse
 import base64
 import io
 import json
+import re
 import subprocess
 import urllib.request
 from pathlib import Path
 
 from glass_svg import (
+    MONO,
+    SANS,
     THEMES,
+    _glass_close,
+    _glass_defs,
+    _glass_open,
     render_dock_button,
     render_flagship_paperbat,
     render_hero,
@@ -108,6 +114,54 @@ def fetch_avatar_b64(url: str) -> str:
     return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
+SKILL_IDS = (
+    "rust,c,cpp,cs,lua,py,ts,js,php,java,kotlin,html,css,bash,"
+    "robloxstudio,godot,unity,blender,laravel,react,vue,nextjs,tauri,tailwind,"
+    "postgres,sqlite,docker,git"
+)
+
+
+def fetch_skill_icons_inner(mode: str) -> tuple[str, str]:
+    """Fetch combined skillicons.dev SVG (28 icons, 2 rows of 14) and namespace IDs."""
+    url = f"https://skillicons.dev/icons?i={SKILL_IDS}&perline=14&theme={mode}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    raw = urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
+    # Strip outer <svg ...> wrapper and capture viewBox.
+    vb_match = re.search(r'viewBox="([^"]+)"', raw)
+    view_box = vb_match.group(1) if vb_match else "0 0 4156 556"
+    start = raw.find(">") + 1
+    end = raw.rfind("</svg>")
+    inner = "\n".join(line.rstrip() for line in raw[start:end].splitlines() if line.strip())
+    # Namespace internal IDs so multiple icons / cards never collide.
+    pfx = "skd_" if mode == "dark" else "skl_"
+    ids = sorted(set(re.findall(r'\bid="([^"]+)"', inner)), key=len, reverse=True)
+    for oid in ids:
+        nid = f"{pfx}{oid}"
+        inner = inner.replace(f'id="{oid}"', f'id="{nid}"')
+        inner = inner.replace(f"url(#{oid})", f"url(#{nid})")
+        inner = inner.replace(f'href="#{oid}"', f'href="#{nid}"')
+    return view_box, inner
+
+
+def render_skills_card(view_box: str, inner_svg: str, mode: str) -> str:
+    t = THEMES[mode]
+    uid = f"skills-{mode}"
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-label="Languages and Tools">
+  <defs>{_glass_defs(uid, t, 1000, 222, 22)}</defs>
+  {_glass_open(uid, 1000, 222)}
+  <text x="36" y="34" font-family="{SANS}" font-size="14" font-weight="700" fill="{t["fg"]}">Languages &amp; Tools</text>
+  <text x="964" y="34" text-anchor="end" font-family="{MONO}" font-size="10" fill="{t["dim"]}">28 core icons  &#183;  systems, game dev &amp; full-stack</text>
+  <svg x="36" y="48" width="928" height="128" viewBox="{view_box}" preserveAspectRatio="xMidYMid meet">
+    {inner_svg}
+  </svg>
+  <line x1="36" y1="184" x2="964" y2="184" stroke="{t["divider"]}" stroke-width="1"/>
+  <text x="500" y="204" text-anchor="middle" font-family="{MONO}" font-size="9.8" fill="{t["muted"]}">Also: Luau  &#183;  Roblox  &#183;  Rojo  &#183;  GDScript  &#183;  Blood  &#183;  Leptos  &#183;  Blade  &#183;  PowerShell  &#183;  MySQL  &#183;  Redis  &#183;  Cloudflare  &#183;  VS Code  &#183;  MCP</text>
+  {_glass_close(t, 1000, 222, 22)}
+</svg>
+"""
+
+
 def write_svg(name: str, text: str) -> None:
     validate_svg(text, name)
     (ASSETS / name).write_text(text, encoding="utf-8")
@@ -151,6 +205,7 @@ def render_previews(out_dir: Path) -> None:
                     (f"card-fusion-merge-simulator-{mode}.svg", 494),
                 ]
             ),
+            load(f"skills-{mode}.svg", 1000),
             load(f"pulse-{mode}.svg", 1000),
         ]
         pad, gap = 24, 14
@@ -199,6 +254,8 @@ def main() -> None:
                 f"card-{slug}-{mode}.svg",
                 render_project_card(by_name[rname], subtitle, icon, desc, mode),
             )
+        vb, inner = fetch_skill_icons_inner(mode)
+        write_svg(f"skills-{mode}.svg", render_skills_card(vb, inner, mode))
         write_svg(f"pulse-{mode}.svg", render_pulse(data, mode))
 
     print(f"generated {len(list(ASSETS.glob('*.svg')))} SVGs in {ASSETS}")
